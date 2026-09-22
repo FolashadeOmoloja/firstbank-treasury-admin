@@ -137,7 +137,7 @@ const UserHeader = () => {
                     </p>
                     <p className="text-sm text-gray-600">
                       Amount:{" "}
-                      <span className="font-medium text-[#002C6C]">
+                      <span className="font-medium text-[#0a2e16]">
                         {alert.amount}
                       </span>
                     </p>
@@ -146,7 +146,7 @@ const UserHeader = () => {
               </div>
 
               <div className="p-3 border-t border-gray-200">
-                <button className="w-full text-sm text-[#002C6C] hover:text-[#001a4d] font-medium">
+                <button className="w-full text-sm text-[#0a2e16] hover:text-[#071d0e] font-medium">
                   View All Notifications
                 </button>
               </div>
@@ -164,10 +164,10 @@ const UserHeader = () => {
           }}
         >
           {/* User Avatar Circle */}
-          <div className="w-10 h-10 bg-[#002C6C] text-white rounded-full flex items-center justify-center font-semibold">
+          <div className="w-10 h-10 bg-[#0a2e16] text-white rounded-full flex items-center justify-center font-semibold">
             {user.initials}
           </div>
-          <p className="font-semibold text-lg text-[#002C6C]">Admin</p>
+          <p className="font-semibold text-lg text-[#0a2e16]">Admin</p>
 
           {/* Dropdown Arrow */}
           <button className="text-gray-400 hover:text-gray-600 transition-colors">

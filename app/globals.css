@@ -3,7 +3,7 @@
 
 @layer utilities {
   .form-input {
-    @apply w-full px-4 py-4 border-2 border-gray-200 rounded-lg text-base transition-colors duration-300 focus:outline-none focus:border-[#002C6C] placeholder:text-sm placeholder:text-gray-400;
+    @apply w-full px-4 py-4 border-2 border-gray-200 rounded-lg text-base transition-colors duration-300 focus:outline-none focus:border-[#3db86a] placeholder:text-sm placeholder:text-gray-400;
   }
 
   button {
@@ -11,7 +11,7 @@
   }
 
   .dropdownBtn {
-    @apply w-full p-4 text-sm text-[#002C6C] font-semibold hover:bg-gray-50 flex items-center gap-2;
+    @apply w-full p-4 text-sm text-[#0a2e16] font-semibold hover:bg-gray-50 flex items-center gap-2;
   }
 }
 

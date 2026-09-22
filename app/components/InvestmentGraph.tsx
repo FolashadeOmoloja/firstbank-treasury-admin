@@ -40,7 +40,7 @@ const InvestmentGraph = () => {
     if (active && payload && payload.length) {
       const data = payload[0].payload;
       return (
-        <div className="bg-[#002C6C] text-white px-3 py-2 rounded-lg shadow-lg text-sm">
+        <div className="bg-[#0a2e16] text-white px-3 py-2 rounded-lg shadow-lg text-sm">
           <div className="font-medium">{data.date}</div>
           <div className="font-bold">₦{data.volume.toLocaleString()}M</div>
           {data.redemptions && (
@@ -59,7 +59,7 @@ const InvestmentGraph = () => {
       {/* Header */}
       <div className="flex items-start justify-between mb-8 max-sm:flex-col gap-y-4">
         <div>
-          <h3 className="text-lg font-semibold text-[#002C6C] mb-1">
+          <h3 className="text-lg font-semibold text-[#0a2e16] mb-1">
             Investment Volume Over Time
           </h3>
           <p className="text-[#333333] text-sm">
@@ -69,7 +69,7 @@ const InvestmentGraph = () => {
 
         <div className="flex items-center gap-2">
           {/* Chart type toggles */}
-          <div className="flex bg-[#F2F2F2] rounded-lg p-1">
+          <div className="flex bg-[#f4faf6] rounded-lg p-1">
             <button className="p-2 rounded-md bg-white shadow-sm">
               <TrendingUp className="w-4 h-4 text-[#333333]" />
             </button>
@@ -79,14 +79,14 @@ const InvestmentGraph = () => {
           </div>
 
           {/* Time period buttons */}
-          <div className="flex bg-[#F2F2F2] rounded-lg p-1 ml-4">
+          <div className="flex bg-[#f4faf6] rounded-lg p-1 ml-4">
             {periods.map((period) => (
               <button
                 key={period.value}
                 onClick={() => setSelectedPeriod(period.value)}
                 className={`px-3 py-1 text-sm font-medium rounded-md transition-all duration-200 ${
                   selectedPeriod === period.value
-                    ? "bg-white text-[#002C6C] shadow-sm"
+                    ? "bg-white text-[#0a2e16] shadow-sm"
                     : "text-gray-500 hover:text-[#333333]"
                 }`}
               >
@@ -128,7 +128,7 @@ const InvestmentGraph = () => {
             <Tooltip
               content={CustomTooltip}
               cursor={{
-                stroke: "#002C6C",
+                stroke: "#0a2e16",
                 strokeWidth: 1,
                 strokeDasharray: "4 4",
               }}
@@ -138,13 +138,13 @@ const InvestmentGraph = () => {
             <Line
               type="monotone"
               dataKey="volume"
-              stroke="#002C6C"
+              stroke="#0a2e16"
               strokeWidth={3}
-              dot={{ fill: "#002C6C", strokeWidth: 2, r: 4 }}
+              dot={{ fill: "#0a2e16", strokeWidth: 2, r: 4 }}
               activeDot={{
                 r: 6,
-                fill: "#FFD100",
-                stroke: "#002C6C",
+                fill: "#3db86a",
+                stroke: "#0a2e16",
                 strokeWidth: 2,
               }}
               strokeLinecap="round"
@@ -168,7 +168,7 @@ const InvestmentGraph = () => {
       {/* Legend */}
       <div className="flex justify-center mt-2 space-x-6">
         <div className="flex items-center">
-          <div className="w-4 h-0.5 bg-[#002C6C] mr-2"></div>
+          <div className="w-4 h-0.5 bg-[#0a2e16] mr-2"></div>
           <span className="text-sm text-gray-700">Investment Volume</span>
         </div>
         <div className="flex items-center">

@@ -191,10 +191,10 @@ NGTB15MAR2026,16.0,180,10000000,2025-03-15,2025-09-11,500,25000000000,2025-03-10
   return (
     <ModalContainer
       handleClose={onClose}
-      Icon={<Upload className="text-[#002C6C]" size={24} />}
+      Icon={<Upload className="text-[#0a2e16]" size={24} />}
       heading={"Bulk Upload NTBs"}
       text="Upload multiple treasury bills via CSV or Excel"
-      firstbank
+      vestora
       backdrop={backdrop}
       scroll
       className="!max-w-2xl"

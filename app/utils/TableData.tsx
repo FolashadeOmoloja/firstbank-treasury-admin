@@ -190,7 +190,7 @@ export const NTBColumn = ({
     accessor: "description",
     cell: (_: any, row: NTBRow) => (
       <div className="space-y-1">
-        <div className="text-sm font-semibold text-[#002C6C]">{row.id}</div>
+        <div className="text-sm font-semibold text-[#0a2e16]">{row.id}</div>
         <div className="text-sm text-gray-500">{row.description}</div>
         <div className="text-sm text-gray-400">{row.code}</div>
         <div className="w-24">
@@ -200,7 +200,7 @@ export const NTBColumn = ({
           {getAvailabilityBar(row.availablePercent, row.status)}
         </div>
         <div className="text-sm text-gray-500">Min: ₦{row.minInvestment}</div>
-        <div className="text-sm font-semibold text-[#002C6C]">
+        <div className="text-sm font-semibold text-[#0a2e16]">
           Rate: {row.rate}
         </div>
       </div>
@@ -223,7 +223,7 @@ export const NTBColumn = ({
     accessor: "totalInvestment",
     cell: (value: string, row: NTBRow) => (
       <div className="flex flex-col gap-1">
-        <span className="text-sm font-semibold text-[#002C6C]">{value}</span>
+        <span className="text-sm font-semibold text-[#0a2e16]">{value}</span>
         <span className="text-sm font-semibold text-gray-500">
           Investors: {row.totalInvestors}
         </span>
@@ -282,12 +282,12 @@ export const MaturedNTBColumn: NTBCol[] = [
     accessor: "description",
     cell: (_: any, row: NTBRow) => (
       <div className="space-y-1">
-        <div className="text-sm font-semibold text-[#002C6C]">{row.id}</div>
+        <div className="text-sm font-semibold text-[#0a2e16]">{row.id}</div>
         <div className="text-sm text-gray-500">{row.description}</div>
         <div className="text-sm text-gray-400">{row.code}</div>
         <div className="w-24"></div>
         <div className="text-sm text-gray-500">Min: ₦{row.minInvestment}</div>
-        <div className="text-sm font-semibold text-[#002C6C]">
+        <div className="text-sm font-semibold text-[#0a2e16]">
           Rate: {row.rate}
         </div>
         <span className="text-teal-700 font-medium text-sm">
@@ -301,7 +301,7 @@ export const MaturedNTBColumn: NTBCol[] = [
     header: "Total Disbursement",
     accessor: "status",
     cell: (value: string, row: NTBRow) => (
-      <div className="font-semibold text-[#002C6C]">₦20,000,000</div>
+      <div className="font-semibold text-[#0a2e16]">₦20,000,000</div>
     ),
   },
 
@@ -310,7 +310,7 @@ export const MaturedNTBColumn: NTBCol[] = [
     accessor: "totalInvestment",
     cell: (value: string, row: NTBRow) => (
       <div className="flex flex-col gap-1">
-        <span className="text-sm font-semibold text-[#002C6C]">{value}</span>
+        <span className="text-sm font-semibold text-[#0a2e16]">{value}</span>
         <span className="text-sm font-semibold text-gray-500">
           Investors: {row.totalInvestors}
         </span>
@@ -375,7 +375,7 @@ export function makeInvestorColumns({
             <div className="flex-shrink-0 h-10 w-10">
               <div
                 className="h-10 w-10 rounded-full flex items-center justify-center text-white font-semibold text-sm"
-                style={{ backgroundColor: "#002C6C" }}
+                style={{ backgroundColor: "#0a2e16" }}
               >
                 {initials}
               </div>
@@ -485,7 +485,7 @@ export function makePreLiqColumns({
             <div className="flex-shrink-0 h-10 w-10">
               <div
                 className="h-10 w-10 rounded-full flex items-center justify-center text-white font-semibold text-sm"
-                style={{ backgroundColor: "#002C6C" }}
+                style={{ backgroundColor: "#0a2e16" }}
               >
                 {initials}
               </div>

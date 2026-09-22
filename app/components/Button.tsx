@@ -21,18 +21,18 @@ const DashboardBtn = ({
       ? ` ${
           disabled
             ? "border-2 border-gray-300 text-gray-500 cursor-not-allowed"
-            : "border-2 border-[#002C6C] bg-white text-gray-700 hover:shadow-md hover:shadow-teal-900/25"
+            : "border-2 border-[#0a2e16] bg-white text-gray-700 hover:shadow-md hover:shadow-teal-900/25"
         }  `
       : variant === "yellow"
       ? ` ${
           disabled
             ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-            : "bg-[#dbb004] hover:bg-[#e0b403]/80 transition-background duration-300 text-white shadow-md hover:shadow-lg "
+            : "bg-[#3db86a] hover:bg-[#35a55e]/80 transition-background duration-300 text-white shadow-md hover:shadow-lg "
         }  `
       : ` ${
           disabled
             ? "bg-gray-300 text-gray-500 cursor-not-allowed"
-            : "bg-[#002C6C] hover:bg-[#00425F] transition-background duration-300 text-white shadow-md hover:shadow-lg "
+            : "bg-[#0a2e16] hover:bg-[#071d0e] transition-background duration-300 text-white shadow-md hover:shadow-lg "
         }  `;
 
   return (

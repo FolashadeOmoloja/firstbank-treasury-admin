@@ -13,7 +13,7 @@ const InvestorHeader = ({
     <div className="flex md:items-center justify-between w-full py-4 px-6 bg-white rounded-2xl shadow max-md:flex-col gap-y-4">
       {/* Left side - Title and Date */}
       <div>
-        <h1 className="text-2xl font-bold text-[#002C6C]">
+        <h1 className="text-2xl font-bold text-[#0a2e16]">
           NTB Investors - {ntbData.code}
         </h1>
         <p className="text-sm text-gray-600 font-medium">

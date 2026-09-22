@@ -7,7 +7,7 @@ const ModalContainer = ({
   heading,
   text,
   scroll = false,
-  firstbank = false,
+  vestora = false,
   backdrop = "bg-black/60 backdrop-blur-sm",
   className = "",
 }: {
@@ -17,7 +17,7 @@ const ModalContainer = ({
   heading: string;
   text: string;
   scroll?: boolean;
-  firstbank?: boolean;
+  vestora?: boolean;
   backdrop?: string;
   className?: string;
 }) => {
@@ -31,7 +31,7 @@ const ModalContainer = ({
         } ${className}`}
       >
         {/* Header with gradient */}
-        <div className="bg-gradient-to-r from-[#002C6C] to-[#005377] px-6 py-4 relative">
+        <div className="bg-gradient-to-r from-[#0a2e16] to-[#1a5c2e] px-6 py-4 relative">
           <button
             className="absolute top-4 right-4 text-white/80 hover:text-white transition-colors p-1 rounded-full bg-white/10"
             onClick={handleClose}
@@ -40,17 +40,17 @@ const ModalContainer = ({
           </button>
 
           <div className="flex items-center space-x-2">
-            <div className="bg-[#FFD100] p-2 rounded-lg">{Icon}</div>
+            <div className="bg-[#3db86a] p-2 rounded-lg">{Icon}</div>
             <div>
               <h2 className="text-xl font-bold text-white">
-                {firstbank && (
-                  <span className="text-[#FFD100] text-shadow-2xs">
-                    FirstBank
+                {vestora && (
+                  <span className="text-[#3db86a] text-shadow-2xs">
+                    Vestora
                   </span>
                 )}{" "}
                 {heading}
               </h2>
-              <p className="text-blue-100 text-sm">{text}</p>
+              <p className="text-green-100 text-sm">{text}</p>
             </div>
           </div>
         </div>

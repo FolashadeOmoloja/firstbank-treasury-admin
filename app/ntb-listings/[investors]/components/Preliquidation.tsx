@@ -112,7 +112,7 @@ const PreLiquidationRequests = ({ ntbDet }: any) => {
       <div className="bg-white rounded-2xl py-4 px-6 shadow">
         <div className="flex md:items-center justify-between max-md:flex-col gap-y-4">
           <div>
-            <h1 className="text-2xl font-bold text-[#002C6C]">
+            <h1 className="text-2xl font-bold text-[#0a2e16]">
               Pre-liquidation Requests
             </h1>
             <p className="text-sm text-gray-600 mt-1">

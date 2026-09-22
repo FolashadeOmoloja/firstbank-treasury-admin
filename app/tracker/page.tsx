@@ -193,16 +193,16 @@ const SettlementMaturityTracker: React.FC = () => {
     <DashboardContainer activeItem="tracker">
       <div className="min-h-screen">
         {/* Header */}
-        <div className="bg-gradient-to-r from-[#002C6C] to-blue-900 rounded-2xl  px-5 py-4 text-white">
+        <div className="bg-gradient-to-r from-[#0a2e16] to-[#1a5c2e] rounded-2xl  px-5 py-4 text-white">
           <div className="flex items-center gap-4">
-            <div className="bg-[#FFD100] p-2 rounded-xl">
-              <Calendar className="w-5 h-5 text-[#002C6C]" />
+            <div className="bg-[#3db86a] p-2 rounded-xl">
+              <Calendar className="w-5 h-5 text-[#0a2e16]" />
             </div>
             <div>
               <h1 className="text-2xl font-bold">
                 Settlement & Maturity Tracker
               </h1>
-              <p className="text-blue-100 text-sm">
+              <p className="text-green-100 text-sm">
                 Monitor settlement schedules and track NTB maturities
               </p>
             </div>
@@ -222,7 +222,7 @@ const SettlementMaturityTracker: React.FC = () => {
                   }
                   className={`w-full flex items-center gap-4 px-4 py-3 rounded-xl text-left transition-all ${
                     item.active
-                      ? "bg-[#FFD100] text-[#002C6C] font-semibold"
+                      ? "bg-[#3db86a] text-[#0a2e16] font-semibold"
                       : "text-gray-600 hover:bg-gray-50"
                   }`}
                 >
@@ -237,7 +237,7 @@ const SettlementMaturityTracker: React.FC = () => {
           <div className="flex-1">
             {activeTab === "settlements" && (
               <div className="bg-white rounded-2xl overflow-hidden">
-                <div className="bg-[#002C6C] text-white lg:p-6 p-4">
+                <div className="bg-[#0a2e16] text-white lg:p-6 p-4">
                   <div className="flex items-center justify-between mb-4">
                     <h2 className="text-xl font-bold flex items-center gap-3">
                       <TrendingUp className="w-5 h-5" />
@@ -252,7 +252,7 @@ const SettlementMaturityTracker: React.FC = () => {
                         onClick={() => setSettlementFilter("all")}
                         className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                           settlementFilter === "all"
-                            ? "bg-[#FFD100] text-[#002C6C]"
+                            ? "bg-[#3db86a] text-[#0a2e16]"
                             : "bg-white/10 hover:bg-white/20"
                         }`}
                       >
@@ -262,7 +262,7 @@ const SettlementMaturityTracker: React.FC = () => {
                         onClick={() => setSettlementFilter("pending")}
                         className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                           settlementFilter === "pending"
-                            ? "bg-[#FFD100] text-[#002C6C]"
+                            ? "bg-[#3db86a] text-[#0a2e16]"
                             : "bg-white/10 hover:bg-white/20"
                         }`}
                       >
@@ -272,7 +272,7 @@ const SettlementMaturityTracker: React.FC = () => {
                         onClick={() => setSettlementFilter("completed")}
                         className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                           settlementFilter === "completed"
-                            ? "bg-[#FFD100] text-[#002C6C]"
+                            ? "bg-[#3db86a] text-[#0a2e16]"
                             : "bg-white/10 hover:bg-white/20"
                         }`}
                       >
@@ -287,7 +287,7 @@ const SettlementMaturityTracker: React.FC = () => {
                           placeholder="Search NTBs..."
                           value={searchTerm}
                           onChange={(e) => setSearchTerm(e.target.value)}
-                          className="w-full bg-white/10 border border-white/20 rounded-lg pl-10 pr-4 py-2 text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-[#FFD100]"
+                          className="w-full bg-white/10 border border-white/20 rounded-lg pl-10 pr-4 py-2 text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-[#3db86a]"
                         />
                       </div>
                     </div>
@@ -303,13 +303,13 @@ const SettlementMaturityTracker: React.FC = () => {
                     >
                       <div className="flex  sm:items-center max-sm:flex-col justify-between mb-4">
                         <div>
-                          <h3 className="text-xl font-bold text-[#002C6C]">
+                          <h3 className="text-xl font-bold text-[#0a2e16]">
                             {settlement.ntbName}
                           </h3>
                           <p className="text-gray-600">{settlement.ntbId}</p>
                         </div>
                         <div className="sm:text-right">
-                          <div className="text-lg font-bold text-[#002C6C]">
+                          <div className="text-lg font-bold text-[#0a2e16]">
                             {formatCurrency(settlement.amount)}
                           </div>
                           <div className="text-sm text-gray-600">
@@ -369,14 +369,14 @@ const SettlementMaturityTracker: React.FC = () => {
                         {settlement.status === "pending" && (
                           <button
                             onClick={() => markAsSettled(settlement.id)}
-                            className="bg-[#FFD100] text-[#002C6C] px-4 py-2 text-sm rounded-lg font-semibold hover:bg-[#e6b800] transition-colors"
+                            className="bg-[#3db86a] text-[#0a2e16] px-4 py-2 text-sm rounded-lg font-semibold hover:bg-[#35a55e] transition-colors"
                           >
                             Mark Settled
                           </button>
                         )}
                         <button
                           onClick={() => uploadProof(settlement.id)}
-                          className="bg-[#002C6C] text-white px-4 py-2 rounded-lg  text-sm font-semibold hover:bg-[#003a5a] transition-colors flex items-center gap-2"
+                          className="bg-[#0a2e16] text-white px-4 py-2 rounded-lg  text-sm font-semibold hover:bg-[#071d0e] transition-colors flex items-center gap-2"
                         >
                           <Upload className="w-4 h-4" />
                           Upload Proof
@@ -390,7 +390,7 @@ const SettlementMaturityTracker: React.FC = () => {
 
             {activeTab === "maturity" && (
               <div className="bg-white rounded-2xl overflow-hidden">
-                <div className="bg-[#002C6C] text-white lg:p-6 p-4">
+                <div className="bg-[#0a2e16] text-white lg:p-6 p-4">
                   <div className="flex items-center justify-between mb-4">
                     <h2 className="text-xl font-bold flex items-center gap-3">
                       <Clock className="w-6 h-6" />
@@ -405,7 +405,7 @@ const SettlementMaturityTracker: React.FC = () => {
                         onClick={() => setMaturityFilter("all")}
                         className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                           maturityFilter === "all"
-                            ? "bg-[#FFD100] text-[#002C6C]"
+                            ? "bg-[#3db86a] text-[#0a2e16]"
                             : "bg-white/10 hover:bg-white/20"
                         }`}
                       >
@@ -415,7 +415,7 @@ const SettlementMaturityTracker: React.FC = () => {
                         onClick={() => setMaturityFilter("upcoming")}
                         className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                           maturityFilter === "upcoming"
-                            ? "bg-[#FFD100] text-[#002C6C]"
+                            ? "bg-[#3db86a] text-[#0a2e16]"
                             : "bg-white/10 hover:bg-white/20"
                         }`}
                       >
@@ -425,7 +425,7 @@ const SettlementMaturityTracker: React.FC = () => {
                         onClick={() => setMaturityFilter("overdue")}
                         className={`px-4 py-2 rounded-lg text-sm font-medium transition-all ${
                           maturityFilter === "overdue"
-                            ? "bg-[#FFD100] text-[#002C6C]"
+                            ? "bg-[#3db86a] text-[#0a2e16]"
                             : "bg-white/10 hover:bg-white/20"
                         }`}
                       ></button>
@@ -438,7 +438,7 @@ const SettlementMaturityTracker: React.FC = () => {
                           placeholder="Search NTBs..."
                           value={searchTerm}
                           onChange={(e) => setSearchTerm(e.target.value)}
-                          className="w-full bg-white/10 border border-white/20 rounded-lg pl-10 pr-4 py-2 text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-[#FFD100]"
+                          className="w-full bg-white/10 border border-white/20 rounded-lg pl-10 pr-4 py-2 text-white placeholder-white/60 focus:outline-none focus:ring-2 focus:ring-[#3db86a]"
                         />
                       </div>
                     </div>
@@ -460,7 +460,7 @@ const SettlementMaturityTracker: React.FC = () => {
                     >
                       <div className="flex sm:items-center max-sm:flex-col justify-between mb-4">
                         <div>
-                          <h3 className="text-xl font-bold text-[#002C6C]">
+                          <h3 className="text-xl font-bold text-[#0a2e16]">
                             {item.ntbName}
                           </h3>
                           <p className="text-gray-600">{item.ntbId}</p>
@@ -472,7 +472,7 @@ const SettlementMaturityTracker: React.FC = () => {
                           )}
                         </div>
                         <div className="sm:text-right max-sm:mt-4">
-                          <div className="text-lg font-bold text-[#002C6C]">
+                          <div className="text-lg font-bold text-[#0a2e16]">
                             {formatCurrency(item.totalAmount)}
                           </div>
                           <div className="text-sm text-gray-600">
@@ -533,7 +533,7 @@ const SettlementMaturityTracker: React.FC = () => {
                       <div className="flex gap-2 flex-wrap">
                         <button
                           onClick={() => sendReminder(item.id)}
-                          className="bg-[#002C6C] text-sm text-white px-4 py-2 rounded-lg font-semibold hover:bg-[#003a5a] transition-colors flex items-center gap-2"
+                          className="bg-[#0a2e16] text-sm text-white px-4 py-2 rounded-lg font-semibold hover:bg-[#071d0e] transition-colors flex items-center gap-2"
                         >
                           <Bell className="w-4 h-4" />
                           Send Reminder
@@ -541,7 +541,7 @@ const SettlementMaturityTracker: React.FC = () => {
                         {item.status === "active" && (
                           <button
                             onClick={() => markAsMatured(item.id)}
-                            className="bg-[#FFD100] text-sm  text-[#002C6C] px-4 py-2 rounded-lg font-semibold hover:bg-[#e6b800] transition-colors"
+                            className="bg-[#3db86a] text-sm  text-[#0a2e16] px-4 py-2 rounded-lg font-semibold hover:bg-[#35a55e] transition-colors"
                           >
                             Mark as Paid
                           </button>

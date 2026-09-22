@@ -62,7 +62,7 @@ export default function Dashboard() {
   return (
     <DashboardContainer activeItem="dashboard">
       <header className="flex justify-between items-center mb-12">
-        <h1 className="text-2xl font-semibold text-[#002C6C]">
+        <h1 className="text-2xl font-semibold text-[#0a2e16]">
           Welcome, Admin
         </h1>
         <UserHeader />
@@ -88,22 +88,22 @@ export default function Dashboard() {
       <div className="flex gap-x-4 gap-y-6 max-[1300px]:flex-col">
         <div className="bg-white p-6 rounded-xl shadow basis-1/2">
           <div className="flex items-center justify-between mb-4 w-full ">
-            <h3 className="text-lg font-semibold text-[#002C6C] ">
+            <h3 className="text-lg font-semibold text-[#0a2e16] ">
               Upcoming Maturities
             </h3>
-            <div className="p-2 bg-[#FFD100]/90 rounded-lg shadow-sm">
-              <Calendar className="text-lg text-[#002C6C]" />
+            <div className="p-2 bg-[#3db86a]/90 rounded-lg shadow-sm">
+              <Calendar className="text-lg text-[#0a2e16]" />
             </div>
           </div>
           <DynamicTable columns={maturityColumns} data={upcomingMaturities} />
         </div>
         <div className="bg-white p-6 rounded-xl shadow basis-1/2">
           <div className="flex items-center justify-between mb-4">
-            <h3 className="text-lg font-semibold text-[#002C6C]">
+            <h3 className="text-lg font-semibold text-[#0a2e16]">
               Low Uptake NTBs
             </h3>
-            <div className="p-2 bg-[#FFD100]/90 rounded-lg shadow-sm">
-              <AlertTriangle className="text-lg text-[#002C6C]" />
+            <div className="p-2 bg-[#3db86a]/90 rounded-lg shadow-sm">
+              <AlertTriangle className="text-lg text-[#0a2e16]" />
             </div>
           </div>
           <DynamicTable columns={lowUptakeColumns} data={lowUptakeNTBs} />

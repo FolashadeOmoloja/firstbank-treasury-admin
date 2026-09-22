@@ -5,11 +5,11 @@ const RecentNotifications = () => {
   return (
     <div className="bg-white rounded-xl shadow mt-6 p-6">
       <div className="flex items-center justify-between mb-5">
-        <h3 className="text-lg font-semibold text-[#002C6C]">
+        <h3 className="text-lg font-semibold text-[#0a2e16]">
           Important Updates
         </h3>
-        <div className="p-2 bg-[#FFD100]/90 rounded-lg shadow-sm">
-          <Bell className="text-lg text-[#002C6C]" />
+        <div className="p-2 bg-[#3db86a]/90 rounded-lg shadow-sm">
+          <Bell className="text-lg text-[#0a2e16]" />
         </div>
       </div>
 

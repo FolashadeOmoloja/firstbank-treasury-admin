@@ -1,4 +1,5 @@
 import { useState } from "react";
+import Image from "next/image";
 import {
   Home,
   List,
@@ -68,7 +69,7 @@ const Sidebar: React.FC<SidebarProps> = ({
         {isMobileOpen ? (
           <X className="w-5 h-5 p-1 left-64 top-3 fixed z-50" />
         ) : (
-          <Menu className="w-5 h-5 bg-[#002C6C] p-1 left-4 top-3 rounded-lg fixed z-50 hover:bg-[#005377] transition-colors duration-200" />
+          <Menu className="w-5 h-5 bg-[#0a2e16] p-1 left-4 top-3 rounded-lg fixed z-50 hover:bg-[#1a5c2e] transition-colors duration-200" />
         )}
       </button>
 
@@ -82,7 +83,7 @@ const Sidebar: React.FC<SidebarProps> = ({
 
       {/* Sidebar */}
       <aside
-        className={`lg:h-screen h-full bg-gradient-to-b  from-[#002C6C] to-blue-800 text-white py-10 px-4 fixed transition-all duration-300 ease-in-out shadow-xl z-40 ${
+        className={`lg:h-screen h-full bg-gradient-to-b  from-[#0a2e16] to-[#1a5c2e] text-white py-10 px-4 fixed transition-all duration-300 ease-in-out shadow-xl z-40 ${
           isCollapsed ? "w-20" : "w-72"
         } ${
           // Mobile responsive classes
@@ -93,15 +94,21 @@ const Sidebar: React.FC<SidebarProps> = ({
       >
         {/* Header */}
         <div className="flex items-center justify-between mb-8 relative">
-          <div className={`transition-opacity duration-300 `}>
-            <h2
-              className={`${
-                isCollapsed
-                  ? "opacity-0 transition-all duration-300"
-                  : "opacity-100 text-2xl font-bold text-[#FFD100] transition-all duration-500"
-              } `}
-            >
-              FirstBank <span className="text-white">Admin</span>
+          <div
+            className={`flex items-center gap-2 transition-opacity duration-300 ${
+              isCollapsed ? "opacity-0" : "opacity-100"
+            }`}
+          >
+            <Image
+              src="/ventora.png"
+              alt="Vestora"
+              width={28}
+              height={28}
+              className="flex-shrink-0"
+            />
+            <h2 className="text-xl font-semibold tracking-tight text-white transition-all duration-500">
+              Vest<span className="text-[#3db86a]">ora</span>{" "}
+              <span className="text-white/70 font-medium">Admin</span>
             </h2>
           </div>
 
@@ -130,7 +137,7 @@ const Sidebar: React.FC<SidebarProps> = ({
                 href={item.href}
                 className={`group relative flex items-center px-4 py-3 rounded-xl transition-all duration-200 ease-in-out ${
                   isActive
-                    ? "bg-[#FFD100] text-[#002C6C] shadow-lg"
+                    ? "bg-[#3db86a] text-[#0a2e16] shadow-lg"
                     : "hover:bg-white/10 hover:translate-x-1"
                 }`}
                 onMouseEnter={() => setHoveredItem(item.id)}
@@ -145,7 +152,7 @@ const Sidebar: React.FC<SidebarProps> = ({
                 >
                   <Icon
                     className={`w-6 h-6 ${
-                      isActive ? "text-[#002C6C]" : "text-white"
+                      isActive ? "text-[#0a2e16]" : "text-white"
                     }`}
                   />
                 </div>
@@ -156,7 +163,7 @@ const Sidebar: React.FC<SidebarProps> = ({
                     isCollapsed
                       ? "opacity-0 translate-x-4 transition-all duration-300 lg:block hidden"
                       : "opacity-100 translate-x-0 transition-all duration-500 "
-                  } ${isActive ? "text-[#002C6C]" : "text-white"}`}
+                  } ${isActive ? "text-[#0a2e16]" : "text-white"}`}
                 >
                   {item.label}
                 </span>
@@ -171,7 +178,7 @@ const Sidebar: React.FC<SidebarProps> = ({
 
                 {/* Hover effect background */}
                 {isHovered && !isActive && (
-                  <div className="absolute inset-0 bg-gradient-to-r from-[#FFD100]/10 to-transparent rounded-xl transition-opacity duration-200" />
+                  <div className="absolute inset-0 bg-gradient-to-r from-[#3db86a]/10 to-transparent rounded-xl transition-opacity duration-200" />
                 )}
               </a>
             );
@@ -183,8 +190,8 @@ const Sidebar: React.FC<SidebarProps> = ({
           <div className="absolute bottom-6 left-4 right-4">
             <div className="bg-white/5 backdrop-blur-sm rounded-lg p-4 border border-white/10">
               <div className="flex items-center space-x-3">
-                <div className="w-10 h-10 bg-[#FFD100] rounded-full flex items-center justify-center">
-                  <span className="text-[#002C6C] font-bold text-sm">AL</span>
+                <div className="w-10 h-10 bg-[#3db86a] rounded-full flex items-center justify-center">
+                  <span className="text-[#0a2e16] font-bold text-sm">AL</span>
                 </div>
                 <div className="flex-1 min-w-0">
                   <p className="text-sm font-medium text-white truncate">

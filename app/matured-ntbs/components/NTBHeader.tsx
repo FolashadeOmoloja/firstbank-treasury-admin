@@ -47,7 +47,7 @@ NGTB15MAR2026,16.0,180,10000000,2025-03-15,2025-09-11,500,25000000000,2025-03-10
     <div className="flex lg:items-center justify-between w-full py-4 px-0 max-lg:flex-col gap-y-4">
       {/* Left side - Title and Date */}
       <div>
-        <h1 className="text-2xl font-bold text-[#002C6C]">
+        <h1 className="text-2xl font-bold text-[#0a2e16]">
           MaturedNTB Listings
         </h1>
         <p className="text-lg text-gray-600 font-medium">

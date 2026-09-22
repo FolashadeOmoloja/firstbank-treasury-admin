@@ -37,7 +37,7 @@ const NTBHeader = ({
     <div className="flex md:items-center justify-between w-full py-4 px-0 max-md:flex-col gap-y-4">
       {/* Left side - Title and Date */}
       <div>
-        <h1 className="text-2xl font-bold text-[#002C6C]">NTB Listings</h1>
+        <h1 className="text-2xl font-bold text-[#0a2e16]">NTB Listings</h1>
         <p className="text-lg text-gray-600 font-medium">
           View, Add and Manage all NTB listings
         </p>
@@ -47,7 +47,7 @@ const NTBHeader = ({
       <div className="relative">
         <button
           onClick={() => setIsOpen((prev) => !prev)}
-          className="bg-[#002C6C] hover:bg-[#003B54] max-w-[166px] text-white px-4 py-2 rounded-lg font-semibolds  flex items-center gap-2 shadow-sm"
+          className="bg-[#0a2e16] hover:bg-[#071d0e] max-w-[166px] text-white px-4 py-2 rounded-lg font-semibolds  flex items-center gap-2 shadow-sm"
         >
           Add New NTBs <HiChevronDown className="w-4 h-4" />
         </button>
@@ -62,8 +62,8 @@ const NTBHeader = ({
               }}
               className="dropdownBtn"
             >
-              <div className="p-1 bg-[#FFD100]/90 rounded-sm shadow-sm">
-                <FiPlus className="text-sm text-[#002C6C]" />
+              <div className="p-1 bg-[#3db86a]/90 rounded-sm shadow-sm">
+                <FiPlus className="text-sm text-[#0a2e16]" />
               </div>
               Create New NTB
             </button>
@@ -75,8 +75,8 @@ const NTBHeader = ({
               }}
               className="dropdownBtn"
             >
-              <div className="p-1 bg-[#FFD100]/90 rounded-sm shadow-sm">
-                <FiUpload className="text-sm text-[#002C6C]" />
+              <div className="p-1 bg-[#3db86a]/90 rounded-sm shadow-sm">
+                <FiUpload className="text-sm text-[#0a2e16]" />
               </div>
               Bulk Upload (CSV/Excel)
             </button>

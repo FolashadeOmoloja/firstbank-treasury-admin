@@ -11,7 +11,7 @@ export const getStatusIcon = (status: any) => {
     case "Rejected":
       return <XCircle className="h-4 w-4 text-red-600" />;
     case "Matured":
-      return <Clock className="h-4 w-4 text-[#002C6C]" />;
+      return <Clock className="h-4 w-4 text-[#0a2e16]" />;
     case "Upcoming":
     case "Pre-liquidated":
     case "Pending":
@@ -35,7 +35,7 @@ export const getStatusBadge = (status: any) => {
     case "Pending":
       return `${baseClasses} bg-yellow-100 text-yellow-700`;
     case "Matured":
-      return `${baseClasses} bg-teal-100 text-[#002C6C]`;
+      return `${baseClasses} bg-teal-100 text-[#0a2e16]`;
     default:
       return `${baseClasses} bg-gray-100 text-gray-700`;
   }

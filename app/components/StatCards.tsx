@@ -20,14 +20,14 @@ const StatsCard: React.FC<StatsCardProps> = ({
   return (
     <div className="group relative bg-white rounded-2xl p-6 shadow-sm hover:shadow-lg transition-all duration-300 hover:-translate-y-1 ">
       {/* Background gradient on hover */}
-      <div className="absolute inset-0 bg-gradient-to-br from-[#FFD100]/5 to-[#005377]/5 rounded-2xl opacity-100" />
+      <div className="absolute inset-0 bg-gradient-to-br from-[#3db86a]/5 to-[#1a5c2e]/5 rounded-2xl opacity-100" />
 
       <div className="relative z-10 flex items-center gap-3">
         {/* Icon */}
         <div
-          className={`inline-flex items-center justify-center w-11 h-11 bg-[#002C6C]/90  rounded-md group-hover:scale-110 transition-transform duration-200`}
+          className={`inline-flex items-center justify-center w-11 h-11 bg-[#0a2e16]/90  rounded-md group-hover:scale-110 transition-transform duration-200`}
         >
-          <Icon className="w-6 h-6 text-[#FFD100]" />
+          <Icon className="w-6 h-6 text-[#3db86a]" />
         </div>
 
         <div>
@@ -36,7 +36,7 @@ const StatsCard: React.FC<StatsCardProps> = ({
 
           {/* Value */}
           <p
-            className={`text-2xl font-bold text-[#002C6C] group-hover:text-[#005377] transition-colors duration-200`}
+            className={`text-2xl font-bold text-[#0a2e16] group-hover:text-[#1a5c2e] transition-colors duration-200`}
           >
             {value}
           </p>
@@ -61,7 +61,7 @@ const StatsCard: React.FC<StatsCardProps> = ({
       </div>
 
       {/* Subtle border accent */}
-      <div className="absolute top-0 left-6 right-6 h-0.5 bg-gradient-to-r from-[#002C6C]/20 to-[#002C6C] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+      <div className="absolute top-0 left-6 right-6 h-0.5 bg-gradient-to-r from-[#0a2e16]/20 to-[#0a2e16] opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
     </div>
   );
 };

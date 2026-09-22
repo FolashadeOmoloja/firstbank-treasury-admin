@@ -84,10 +84,10 @@ export default function CreateNTBModal({
   return (
     <ModalContainer
       handleClose={onClose}
-      Icon={<Plus className="text-[#002C6C]" size={24} />}
+      Icon={<Plus className="text-[#0a2e16]" size={24} />}
       heading={"Add New NTB"}
       text="Create a new treasury bill offering"
-      firstbank
+      vestora
       backdrop={backdrop}
       scroll
       className="!max-w-3xl"
@@ -99,7 +99,7 @@ export default function CreateNTBModal({
             <div className="space-y-4">
               {/* Title/NTB Code */}
               <div className="space-y-2">
-                <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                   <span>NTB Code</span>
                 </label>
                 <input
@@ -114,7 +114,7 @@ export default function CreateNTBModal({
               {/* Rate and Tenor Row */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                     <Percent size={16} />
                     <span>Annual Rate (%)</span>
                   </label>
@@ -128,7 +128,7 @@ export default function CreateNTBModal({
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                     <Clock size={16} />
                     <span>Tenor (Days)</span>
                   </label>
@@ -144,7 +144,7 @@ export default function CreateNTBModal({
 
               {/* Minimum Investment */}
               <div className="space-y-2">
-                <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                   <DollarSign size={16} />
                   <span>Minimum Investment</span>
                 </label>
@@ -167,7 +167,7 @@ export default function CreateNTBModal({
               {/* Date Fields */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                     <Calendar size={16} />
                     <span>Settlement Date</span>
                   </label>
@@ -179,7 +179,7 @@ export default function CreateNTBModal({
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                     <Calendar size={16} />
                     <span>Maturity Date</span>
                   </label>
@@ -198,7 +198,7 @@ export default function CreateNTBModal({
               {/* Offer Details */}
               <div className="grid grid-cols-2 gap-4">
                 <div className="space-y-2">
-                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                     <Users size={16} />
                     <span>Total Units</span>
                   </label>
@@ -213,7 +213,7 @@ export default function CreateNTBModal({
                   />
                 </div>
                 <div className="space-y-2">
-                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                  <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                     <DollarSign size={16} />
                     <span>Offer Size</span>
                   </label>
@@ -236,7 +236,7 @@ export default function CreateNTBModal({
 
               {/* Investors Deadline */}
               <div className="space-y-2">
-                <label className="flex items-center space-x-2 text-sm font-semibold text-[#002C6C]">
+                <label className="flex items-center space-x-2 text-sm font-semibold text-[#0a2e16]">
                   <Calendar size={16} />
                   <span>Investors Deadline</span>
                 </label>
@@ -254,7 +254,7 @@ export default function CreateNTBModal({
               <div className="bg-teal-50 border border-teal-200 rounded-xl p-4">
                 <div className="flex items-center justify-between">
                   <div>
-                    <h4 className="font-semibold text-[#002C6C] text-sm">
+                    <h4 className="font-semibold text-[#0a2e16] text-sm">
                       Auto-Generate Status
                     </h4>
                     <p className="text-xs text-gray-600 mt-1">
@@ -280,7 +280,7 @@ export default function CreateNTBModal({
               {/* Preview Summary */}
               {formData.title && formData.rate && formData.tenor && (
                 <div className="bg-gradient-to-r from-teal-50 to-emerald-50 border border-teal-200 rounded-xl p-4">
-                  <h4 className="font-semibold text-[#002C6C] text-sm mb-2">
+                  <h4 className="font-semibold text-[#0a2e16] text-sm mb-2">
                     Preview Summary
                   </h4>
                   <div className="text-xs text-teal-700 space-y-1">
@@ -328,8 +328,8 @@ export default function CreateNTBModal({
 
               {/* Security Notice */}
               <div className="flex items-center justify-center space-x-2 text-xs text-gray-500">
-                <Shield size={14} className="text-[#002C6C]" />
-                <span>Secured by FirstBank's treasury system</span>
+                <Shield size={14} className="text-[#0a2e16]" />
+                <span>Secured by Vestora's treasury system</span>
               </div>
             </div>
           </>

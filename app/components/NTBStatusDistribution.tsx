@@ -1,15 +1,15 @@
 import { ResponsiveContainer, Pie, Cell, Tooltip, PieChart } from "recharts";
 
 const ntbStatusData = [
-  { name: "Active", value: 65, color: "#002C6C" }, // Deep Teal (darker than background)
-  { name: "Matured", value: 25, color: "#FFD100" }, // Soft Ice Blue for contrast
+  { name: "Active", value: 65, color: "#0a2e16" }, // Deep Teal (darker than background)
+  { name: "Matured", value: 25, color: "#3db86a" }, // Soft Ice Blue for contrast
   { name: "Pre-liquidated", value: 10, color: "#fb2c36" }, // Warm Amber/Yellow-Orange
 ];
 
 const NTBStatusDistribution = () => {
   return (
-    <div className="bg-[#e5e9f6] rounded-xl p-6 shadow-sm   basis-[50%] flex-1">
-      <h3 className="text-lg font-bold mb-10 text-[#002C6C]">
+    <div className="bg-[#e8f5ed] rounded-xl p-6 shadow-sm   basis-[50%] flex-1">
+      <h3 className="text-lg font-bold mb-10 text-[#0a2e16]">
         NTB Status Distribution
       </h3>
       <div className="flex flex-col justify-center">
@@ -46,7 +46,7 @@ const NTBStatusDistribution = () => {
             </div>
           ))}
         </div>
-        <p className="text-[#002C6C] mt-6 text-sm font-semibold">
+        <p className="text-[#0a2e16] mt-6 text-sm font-semibold">
           Total NTBs uploaded: <span className="font-bold">47</span>
         </p>
       </div>

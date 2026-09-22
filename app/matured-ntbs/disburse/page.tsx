@@ -228,8 +228,8 @@ const DisbursementPage = () => {
       <div className="min-h-screen">
         <div className="flex items-center justify-between w-full py-4 px-6 bg-white rounded-2xl shadow">
           <div>
-            <h1 className="text-2xl font-bold text-[#002C6C]">
-              <span className="text-[#FFD100] text-shadow-2xs">FirstBank</span>{" "}
+            <h1 className="text-2xl font-bold text-[#0a2e16]">
+              <span className="text-[#3db86a] text-shadow-2xs">Vestora</span>{" "}
               Disbursement Management
             </h1>
             <p className="text-sm text-gray-600 font-medium">
@@ -242,13 +242,13 @@ const DisbursementPage = () => {
             <div className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-8 gap-y-4">
               {/* Search Bar */}
               <div className="relative flex-1 max-w-md">
-                <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-[#002C6C] h-4 w-4" />
+                <Search className="absolute left-3 top-1/2 transform -translate-y-1/2 text-[#0a2e16] h-4 w-4" />
                 <input
                   type="text"
                   placeholder="Search Investors.."
                   value={searchTerm}
                   onChange={(e) => setSearchTerm(e.target.value)}
-                  className="placeholder:text-gray-400 placeholder:text-sm w-full pl-10 pr-4 py-3 bg-white rounded-lg focus:ring-2 focus:ring-[#002C6C] focus:border-transparent outline-none shadow"
+                  className="placeholder:text-gray-400 placeholder:text-sm w-full pl-10 pr-4 py-3 bg-white rounded-lg focus:ring-2 focus:ring-[#0a2e16] focus:border-transparent outline-none shadow"
                 />
               </div>
 
@@ -301,7 +301,7 @@ const DisbursementPage = () => {
           <div className="bg-white rounded-xl shadow-lg overflow-hidden max-w-screen">
             <div className="overflow-x-auto">
               <table className="w-full">
-                <thead className="bg-[#005377] text-white">
+                <thead className="bg-[#1a5c2e] text-white">
                   <tr>
                     <th className="p-4 text-left">
                       <input
@@ -312,7 +312,7 @@ const DisbursementPage = () => {
                             pendingInvestors.length &&
                           pendingInvestors.length > 0
                         }
-                        className="w-5 h-5 accent-[#FFD100]"
+                        className="w-5 h-5 accent-[#3db86a]"
                       />
                     </th>
                     <th className="p-4 text-left font-semibold">
@@ -338,7 +338,7 @@ const DisbursementPage = () => {
                   {filteredInvestors.map((investor) => (
                     <tr
                       key={investor.id}
-                      className="border-b border-[#F2F2F2] hover:bg-[#FFD100]/5 transition-colors"
+                      className="border-b border-[#f4faf6] hover:bg-[#3db86a]/5 transition-colors"
                     >
                       <td className="p-4">
                         <input
@@ -348,7 +348,7 @@ const DisbursementPage = () => {
                             handleSelectInvestor(investor.id, e.target.checked)
                           }
                           disabled={investor.status === "disbursed"}
-                          className="w-5 h-5 accent-[#FFD100] disabled:opacity-50"
+                          className="w-5 h-5 accent-[#3db86a] disabled:opacity-50"
                         />
                       </td>
                       <td className="p-4">
@@ -361,13 +361,13 @@ const DisbursementPage = () => {
                           </div>
                         </div>
                       </td>
-                      <td className="p-4 font-bold text-[#005377]">
+                      <td className="p-4 font-bold text-[#1a5c2e]">
                         {formatCurrency(investor.investmentAmount)}
                       </td>
-                      <td className="p-4 font-bold text-[#005377]">
+                      <td className="p-4 font-bold text-[#1a5c2e]">
                         {formatCurrency(investor.returnAmount)}
                       </td>
-                      <td className="p-4 font-bold text-[#005377]">
+                      <td className="p-4 font-bold text-[#1a5c2e]">
                         {formatCurrency(investor.disbursementAmount)}
                       </td>
                       <td className="p-4">
@@ -412,10 +412,10 @@ const DisbursementPage = () => {
             </div>
 
             {/* Summary Bar */}
-            <div className="bg-[#005377] text-white p-6 flex justify-between items-center flex-wrap gap-y-4">
+            <div className="bg-[#1a5c2e] text-white p-6 flex justify-between items-center flex-wrap gap-y-4">
               <div className="flex gap-8 flex-wrap gap-y-4">
                 <div className="text-center">
-                  <div className="text-[#FFD100] text-2xl font-bold">
+                  <div className="text-[#3db86a] text-2xl font-bold">
                     {formatCurrency(
                       pendingInvestors.reduce(
                         (sum, inv) => sum + inv.disbursementAmount,
@@ -426,7 +426,7 @@ const DisbursementPage = () => {
                   <div className="text-sm opacity-90">Pending Amount</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-[#FFD100] text-2xl font-bold">
+                  <div className="text-[#3db86a] text-2xl font-bold">
                     {formatCurrency(
                       disbursedInvestors.reduce(
                         (sum, inv) => sum + inv.disbursementAmount,
@@ -437,7 +437,7 @@ const DisbursementPage = () => {
                   <div className="text-sm opacity-90">Disbursed Amount</div>
                 </div>
                 <div className="text-center">
-                  <div className="text-[#FFD100] text-2xl font-bold">
+                  <div className="text-[#3db86a] text-2xl font-bold">
                     {(
                       (pendingInvestors.length / investors.length) *
                       100
@@ -461,14 +461,14 @@ const DisbursementPage = () => {
         {showModal && modalConfig && (
           <div className="fixed inset-0 bg-black/50 flex items-center justify-center z-50">
             <div className="bg-white rounded-xl p-8 max-w-md w-full mx-4">
-              <h3 className="text-[#002C6C] text-xl font-bold mb-4">
+              <h3 className="text-[#0a2e16] text-xl font-bold mb-4">
                 Confirm Disbursement
               </h3>
               <p className="text-[#333333] mb-6">{modalConfig.message}</p>
               <div className="flex gap-4 justify-center">
                 <button
                   onClick={closeModal}
-                  className="bg-[#005377] text-white px-6 py-2 rounded-lg font-semibold hover:bg-[#002C6C] transition-colors"
+                  className="bg-[#1a5c2e] text-white px-6 py-2 rounded-lg font-semibold hover:bg-[#0a2e16] transition-colors"
                 >
                   Cancel
                 </button>
@@ -477,7 +477,7 @@ const DisbursementPage = () => {
                     modalConfig.action();
                     closeModal();
                   }}
-                  className="bg-[#FFD100] text-[#002C6C] px-6 py-2 rounded-lg font-semibold hover:bg-[#E6B800] transition-colors"
+                  className="bg-[#3db86a] text-[#0a2e16] px-6 py-2 rounded-lg font-semibold hover:bg-[#35a55e] transition-colors"
                 >
                   Confirm
                 </button>

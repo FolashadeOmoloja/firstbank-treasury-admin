@@ -19,7 +19,7 @@ function DynamicTable<T extends object>({
     <div className="w-full  max-w-screen ">
       <div className="overflow-x-auto">
         <table className="w-full text-left border-collapse">
-          <thead className="bg-[#002C6C]  py-3">
+          <thead className="bg-[#0a2e16]  py-3">
             <tr className="">
               {columns.map((col, i) => (
                 <th

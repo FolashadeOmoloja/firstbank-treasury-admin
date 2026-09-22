@@ -21,13 +21,13 @@ const TableFilter = ({
   Icon: React.ElementType;
 }) => {
   return (
-    <div className="relative text-[#002C6C]">
+    <div className="relative text-[#0a2e16]">
       <button
         onClick={onClick}
         className="flex items-center gap-2 px-3 h-12  bg-white rounded-lg shadow"
       >
-        <div className="p-1.5 bg-[#FFD100]/90 rounded-sm shadow-sm">
-          {Icon && <Icon className="text-[#002C6C] w-3.5 h-3.5" />}
+        <div className="p-1.5 bg-[#3db86a]/90 rounded-sm shadow-sm">
+          {Icon && <Icon className="text-[#0a2e16] w-3.5 h-3.5" />}
         </div>
 
         <span className="text-sm">
@@ -63,10 +63,10 @@ export const Pagination = ({ filteredData }: { filteredData: any[] }) => (
         1-{filteredData.length} of {filteredData.length}
       </span>
       <div className="flex gap-2">
-        <button className="p-1 hover:text-[#002C6C] text-[#FFD100] ">
+        <button className="p-1 hover:text-[#0a2e16] text-[#3db86a] ">
           <ChevronDown className="h-4 w-4 rotate-90" />
         </button>
-        <button className="p-1 hover:text-[#002C6C] text-[#FFD100]">
+        <button className="p-1 hover:text-[#0a2e16] text-[#3db86a]">
           <ChevronDown className="h-4 w-4 -rotate-90" />
         </button>
       </div>

@@ -19,7 +19,7 @@ const DashboardContainer = ({
       <div
         className={`flex-1 ml-0 ${
           isCollapsed ? "lg:ml-20" : "lg:ml-72"
-        } min-h-screen bg-[#F5F8FC]  p-10 px-7 max-md:px-6 max-sm:px-4 transition-all duration-300`}
+        } min-h-screen bg-[#f4faf6]  p-10 px-7 max-md:px-6 max-sm:px-4 transition-all duration-300`}
       >
         {children}
       </div>
